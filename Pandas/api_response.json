@@ -1,0 +1,95 @@
+{
+  "code": 200,
+  "data": {
+    "products": [
+      {
+        "id": "101",
+        "name": " 鼠标 ",
+        "category": "COMPUTER",
+        "price": "¥59",
+        "sales": "1,200",
+        "shop": {
+          "name": "A店",
+          "city": "上海"
+        }
+      },
+      {
+        "id": "102",
+        "name": "键盘",
+        "category": "computer",
+        "price": "¥129",
+        "sales": "850",
+        "shop": {
+          "name": "A店",
+          "city": "上海"
+        }
+      },
+      {
+        "id": "103",
+        "name": "耳机",
+        "category": "DIGITAL",
+        "price": "¥199",
+        "sales": "2,300",
+        "shop": {
+          "name": "B店",
+          "city": "北京"
+        }
+      },
+      {
+        "id": "104",
+        "name": "显示器",
+        "category": "Computer",
+        "price": "¥899",
+        "sales": "300",
+        "shop": {
+          "name": "B店",
+          "city": "北京"
+        }
+      },
+      {
+        "id": "105",
+        "name": "音箱",
+        "category": "digital",
+        "price": "¥299",
+        "sales": "500",
+        "shop": {
+          "name": "A店",
+          "city": "上海"
+        }
+      },
+      {
+        "id": "106",
+        "name": "充电器",
+        "category": "DIGITAL",
+        "price": "¥79",
+        "sales": "1,500",
+        "shop": {
+          "name": "B店",
+          "city": "北京"
+        }
+      },
+      {
+        "id": "101",
+        "name": "鼠标",
+        "category": "computer",
+        "price": "¥59",
+        "sales": "1,200",
+        "shop": {
+          "name": "A店",
+          "city": "上海"
+        }
+      },
+      {
+        "id": "107",
+        "name": "数据线",
+        "category": "digital",
+        "price": null,
+        "sales": "400",
+        "shop": {
+          "name": "A店",
+          "city": "上海"
+        }
+      }
+    ]
+  }
+}
